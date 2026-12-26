@@ -36,6 +36,20 @@ I'm interested in how agents **reason, use tools, retrieve information, remember
 
 > **I tend to learn by building.**
 
+<br>
+
+<div align="center">
+
+<a href="https://getopenpass.dev/@Xer0oo7/badges?badge=crew"><img src="https://getopenpass.dev/badge/Xer0oo7/crew.svg" alt="Founding crew of Open Pass" width="180"></a>
+
+Founding crew of **[Open Pass](https://getopenpass.dev)**
+
+Open Source Passport and README badges for your open source work.
+
+**[Get yours at getopenpass.dev →](https://getopenpass.dev)**
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:1F6FEB,100:0D1117&width=100%" width="100%"/>
 
 ## `02` — FOCUS POINTS
